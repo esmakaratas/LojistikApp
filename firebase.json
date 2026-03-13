@@ -1,0 +1,29 @@
+{
+    "firestore": {
+      "rules": "firestore.rules",
+      "indexes": "firestore.indexes.json"
+    },
+    "flutter": {
+      "platforms": {
+        "android": {
+          "default": {
+            "projectId": "lojistik-app-47bf4",
+            "appId": "1:822230703681:android:ea63dfa8b908265f3f30c0",
+            "fileOutput": "android/app/google-services.json"
+          }
+        },
+        "dart": {
+          "lib/firebase_options.dart": {
+            "projectId": "lojistik-app-47bf4",
+            "configurations": {
+              "android": "1:822230703681:android:ea63dfa8b908265f3f30c0",
+              "ios": "1:822230703681:ios:6207e987478346cd3f30c0",
+              "macos": "1:822230703681:ios:6207e987478346cd3f30c0",
+              "web": "1:822230703681:web:3ef6702dcf665d2b3f30c0",
+              "windows": "1:822230703681:web:36f9b3ec43d1b73b3f30c0"
+            }
+          }
+        }
+      }
+    }
+  }

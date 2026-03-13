@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "822230703681",
+    "project_id": "lojistik-app-47bf4",
+    "storage_bucket": "lojistik-app-47bf4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:822230703681:android:ea63dfa8b908265f3f30c0",
+        "android_client_info": {
+          "package_name": "com.lojistik.lojistik_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAgYsWL8uzkndHFPHvADL-Kl07CYLHFsuA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
